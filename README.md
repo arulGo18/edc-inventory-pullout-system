@@ -7,7 +7,7 @@ Spreadsheet dapat diakses melalui link berikut (akses lihat saja):
 https://docs.google.com/spreadsheets/d/15cxZYpCgfYxWbW_Lsp7F2djV_0uxtuguLOUx9p7g4Lo/edit?usp=drive_link
 
 ## Latar Belakang
-Project ini dibuat untuk menyesuaikan dengan kebutuhan magang di PT Mitra Transaksi Indonesia, khususnya pada pekerjaan administrasi dan operasional yang meliputi:
+Project ini dibuat untuk menyesuaikan dengan kebutuhan, khususnya pada pekerjaan administrasi dan operasional yang meliputi:
 - Pengelolaan inventaris mesin EDC
 - Pencatatan dan monitoring pullout EDC
 - Pengelolaan work order manual dan digital
